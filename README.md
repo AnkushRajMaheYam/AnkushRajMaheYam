@@ -5,7 +5,7 @@
 ### 🚀 About Me  
 - 💻 **Expertise:** Full Stack Development (Java, JavaScript), Data Structures & Algorithms, and Cybersecurity.  
 - 🎓 **Education:** B.Tech in Electrical & Electronics Engineering.  
-- 🌱 Currently I am training **Java Full Stack Development** at **Q-Spider/J-Spider Software Training Institute**.  
+- 🌱 I have done my training in **Java Full Stack Development** at **Q-Spider/J-Spider Software Training Institute**.  
 - 🏗️ Projects include **E-commerce Websites**, **News Websites**, and innovative systems like **Three Phase Line Fault Detector** and **Laser Light Security System**.  
 - 💼 Aspiring to become a **successful software developer** and create a significant impact in the tech world.  
 
