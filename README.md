@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Ankush Raj Mahe Yam (ARMY)!
+# 👋 Hey, I'm Ankush Raj!
 
 ### Embedded Engineer @ Sofcon Pvt. Ltd. | EEE Graduate | Programming & Electronics | Web Development | Digital Marketing | Former SEO Analyst at Brightrays
 
